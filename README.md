@@ -88,7 +88,7 @@ Each project folder has its own readme. It says what the project does and what l
 
 ## 6. Progress
 
-I track everything in a checklist: *(add your tracker link here)*
+I track everything in a checklist: https://claude.ai/artifact/CELJqvwE1HUguydNQZAzUo
 
 | | Done |
 | --- | --- |
