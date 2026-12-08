@@ -68,7 +68,7 @@ Once a core is finished it gets 9 add ons. Each one is built on its own branch.
 ## 4. How the Repo Works
 
 ```
-cs-projects/
+Personal-CS-Projects/
 ├── README.md
 └── projects/
     ├── 0001-hangman/
